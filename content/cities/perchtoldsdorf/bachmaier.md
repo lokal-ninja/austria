@@ -1,5 +1,5 @@
 ---
 title: "Bachmaier"
 url: /perchtoldsdorf/bachmaier/
-shop: Schmuck
+shop: Leerstehend
 ---

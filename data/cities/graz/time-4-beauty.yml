@@ -7,7 +7,5 @@ city: Graz
 street: Leonhardstraße
 housenumber: "34"
 phone: ""
-opening_hours: |-
-    "Montag – Freitag
-    nach Terminvereinbarung"
+opening_hours: '"Montag - Freitag, nach Terminvereinbarung"'
 website: ""

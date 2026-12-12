@@ -1,6 +1,6 @@
 ---
 title: Laakirchen
 url: /laakirchen/
-latitude: 47.954
-longitude: 13.819
+latitude: 47.991
+longitude: 13.808
 ---

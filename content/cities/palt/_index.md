@@ -1,6 +1,6 @@
 ---
 title: Palt
 url: /palt/
-latitude: 48.385
-longitude: 15.613
+latitude: 48.389
+longitude: 15.607
 ---

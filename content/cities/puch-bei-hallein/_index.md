@@ -1,6 +1,6 @@
 ---
 title: Puch bei Hallein
 url: /puch-bei-hallein/
-latitude: 47.729
-longitude: 13.087
+latitude: 47.719
+longitude: 13.096
 ---

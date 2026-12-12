@@ -1,6 +1,6 @@
 ---
 title: Strobl
 url: /strobl/
-latitude: 47.712
-longitude: 13.489
+latitude: 47.715
+longitude: 13.478
 ---

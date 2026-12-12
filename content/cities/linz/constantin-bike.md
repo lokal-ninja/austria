@@ -1,5 +1,5 @@
 ---
-title: "constantin bike"
+title: "Constantin Bike"
 url: /linz/constantin-bike/
 shop: Fahrrad
 ---

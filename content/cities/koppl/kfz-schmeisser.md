@@ -1,5 +1,5 @@
 ---
-title: "Kfz Schmeisser"
+title: "KFZ Schmeisser"
 url: /koppl/kfz-schmeisser/
 shop: Autowerkstatt
 ---

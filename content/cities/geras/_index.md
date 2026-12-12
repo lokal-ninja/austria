@@ -1,6 +1,6 @@
 ---
 title: Geras
 url: /geras/
-latitude: 48.799
-longitude: 15.675
+latitude: 48.797
+longitude: 15.673
 ---

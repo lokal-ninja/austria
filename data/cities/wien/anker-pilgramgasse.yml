@@ -7,5 +7,6 @@ city: Wien
 street: Pilgramgasse
 housenumber: "24"
 phone: +43 1 5865760
-opening_hours: Mo-Fr 05:30-18:30; Sa,Su,PH 06:00-17:00
+opening_hours: Mo-Fr 05:30-18:30; Sa-Su,PH 06:00-18:00; Jan 01,Jan 06,Dec 08,Dec 24-26,Dec
+    31 06:00-17:00; Dec 01-Dec 24 Sa 06:00-18:00 open "Adventsamstage"
 website: https://www.ankerbrot.at/
